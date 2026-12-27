@@ -1,0 +1,33 @@
+{
+ "n": 4821,
+ "name": "Textile Dyeing Organizer",
+ "function": "textile dyeing organizer with cards, collections, records and shared responsibilities",
+ "palette": "#e76f51",
+ "layout": "loom",
+ "port": 48210,
+ "defaults": [
+  24.0,
+  6.0,
+  2.0,
+  10.0
+ ],
+ "result": [
+  18.0,
+  1.8,
+  24.0,
+  25.0
+ ],
+ "inputs": [
+  "Items to organize (dye baths)",
+  "Already organized",
+  "Organized per week",
+  "Weeks available"
+ ],
+ "outputs": [
+  "Still to organize",
+  "Needed per week",
+  "Projected organized",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M28 44 h64 l-8 52 H36 Z\" fill=\"none\" stroke=\"#e76f51\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M28 62 q16 -10 32 0 q16 10 32 0\" fill=\"none\" stroke=\"#e76f51\" stroke-width=\"5\"/><circle cx=\"48\" cy=\"32\" r=\"5\" fill=\"#e76f51\"/><circle cx=\"70\" cy=\"24\" r=\"4\" fill=\"#e76f51\"/></svg>"
+}
